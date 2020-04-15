@@ -9,7 +9,7 @@
     * [RebbitMQ](https://github.com/nibro7778/mydiary/wiki/RebbitMQ)
     * [Redis cache](https://github.com/nibro7778/mydiary/wiki/Redis-cache)
     * [RavenDB (NoSQL)](https://github.com/nibro7778/mydiary/wiki/RavenDB-(NoSQL))
-* [Code anc Concept](https://github.com/nibro7778/mydiary/wiki/Code)
+* [Code and Concept](https://github.com/nibro7778/mydiary/wiki/Code)
     * [ASP.NET API Versioning](https://github.com/nibro7778/mydiary/wiki/ASP.NET-API-Versioning)
     * [ASP.NET Healthcheck](https://github.com/nibro7778/mydiary/wiki/ASP.NET-Health-check)
     * [Swagger Implementation](https://github.com/nibro7778/mydiary/wiki/Swagger-Implementation)
