@@ -1,4 +1,4 @@
-The architecture proposes a microservice oriented architecture implementation with multiple autonomous microservices which means each owning its own data/DB and implementing using simple data-driven design and Domain-driven design using CQRS pattern using HTTP as communication protocol and asynchronous communication using event bus (e.g RebbitMQ/NServicebus)
+The architecture proposes a micro-service oriented architecture implementation with multiple autonomous micro-services which means each owning its own data/DB and implementing using simple data-driven design and Domain-driven design using CQRS pattern using HTTP as communication protocol and asynchronous communication using event bus (e.g RebbitMQ/NServicebus)
 
 * API Gateway
 * Identity Server
@@ -6,6 +6,8 @@ The architecture proposes a microservice oriented architecture implementation wi
   - Contact service
   - Note service
   - Event service
+
+![](https://github.com/nibro7778/mydiary/blob/master/doc/architecturedesign.PNG)
 
 ### Internal architecture
 #### Contact service
