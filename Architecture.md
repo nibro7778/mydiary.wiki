@@ -9,7 +9,7 @@ The architecture proposes a microservice oriented architecture implementation wi
 
 ### Internal architecture
 #### Contact service
-This microservice contains a set of APIs which are used for managing personal contacts. Contact details are address, email, phone number, etc. Contact service uses Domain Driven Desing using the CQRS pattern. We have used SQL Server database
+This micro service contains a set of APIs which are used for managing personal contacts. Contact details are address, email, phone number, etc. Contact service uses Domain Driven Design and We have used SQL Server as back end database
 
 #### Note services
 Note-taking service. you can note whatever's in your mind just for your future reference. you can connect each note with your contact and event
